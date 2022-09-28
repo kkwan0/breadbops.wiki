@@ -16,7 +16,7 @@ We will use algorithms through different calculators for cars. We will also try 
 ![Breadbops architecture](https://user-images.githubusercontent.com/64157584/192701733-61592e2f-7e0f-4db8-a19d-24898fda83c5.png)
 
 
-# Wireframes
+# Wireframes:
 
 ![image](https://user-images.githubusercontent.com/44128572/192704209-b2aff0bc-5367-4f72-8901-3be4d8ab3f74.png)
 
